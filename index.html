@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — GIBL Acc Opening Helper</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      color: #18181b;
+      background: #f9fafb;
+    }
+
+    .wrapper {
+      max-width: 760px;
+      margin: 48px auto;
+      background: #fff;
+      border: 1px solid #e4e4e7;
+      border-radius: 12px;
+      padding: 48px 56px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: #d81a2a;
+      border: 1.5px solid #d81a2a;
+      border-radius: 4px;
+      padding: 2px 8px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #09090b;
+      margin-bottom: 8px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: #71717a;
+      margin-bottom: 36px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid #f3f4f6;
+    }
+
+    h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #09090b;
+      margin: 32px 0 10px;
+    }
+
+    p { margin-bottom: 12px; color: #3f3f46; }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+      color: #3f3f46;
+    }
+
+    ul li { margin-bottom: 6px; }
+
+    .highlight {
+      background: #f0fdf4;
+      border-left: 3px solid #16a34a;
+      border-radius: 4px;
+      padding: 12px 16px;
+      margin: 16px 0;
+      color: #15803d;
+      font-size: 14px;
+    }
+
+    .contact-box {
+      background: #f4f4f5;
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-top: 16px;
+    }
+
+    .contact-box p { margin: 0; color: #52525b; }
+    .contact-box a { color: #d81a2a; text-decoration: none; }
+    .contact-box a:hover { text-decoration: underline; }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #f3f4f6;
+      font-size: 13px;
+      color: #a1a1aa;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="badge">Chrome Extension</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>GIBL Acc Opening Helper</strong> &nbsp;·&nbsp; Developed by Amnil Technologies &nbsp;·&nbsp;
+      Last updated: May 2025
+    </p>
+
+    <h2>Overview</h2>
+    <p>
+      GIBL Acc Opening Helper is an internal Chrome extension built for GIBL and Amnil Technologies staff.
+      This policy explains what data the extension handles, how it is stored, and what it is used for.
+    </p>
+
+    <div class="highlight">
+      No data collected by this extension is ever sent to any external server, third party, or remote endpoint.
+      All data remains entirely on the user's device and within Chrome's own storage infrastructure.
+    </div>
+
+    <h2>Data We Collect</h2>
+    <p>The extension collects only the data that the user explicitly enters:</p>
+    <ul>
+      <li><strong>Login credentials</strong> — usernames and passwords saved by the user for GIBL internal web applications.</li>
+      <li><strong>Domain configuration</strong> — custom domain labels, URLs, and linked environment URLs added by the user.</li>
+      <li><strong>Extension settings</strong> — toggle states for Auto Redirect, Account Switcher, Table Style, and Safe Mode.</li>
+    </ul>
+    <p>The extension does not collect names, email addresses, browsing history, location data, or any other personal information.</p>
+
+    <h2>How Data Is Stored</h2>
+    <ul>
+      <li>
+        <strong>Chrome Sync Storage (<code>chrome.storage.sync</code>)</strong> — credentials, domains, and settings
+        are stored here and synced across the user's Chrome profile by Google Chrome. This data is subject to
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+      </li>
+      <li>
+        <strong>Chrome Local Storage (<code>chrome.storage.local</code>)</strong> — short-lived flags used only
+        to coordinate account switching and post-logout page redirects. These flags are deleted immediately after use.
+      </li>
+    </ul>
+
+    <h2>How Data Is Used</h2>
+    <p>Stored credentials and settings are used solely to:</p>
+    <ul>
+      <li>Autofill login forms on authorized GIBL domains.</li>
+      <li>Switch between saved accounts automatically after logout.</li>
+      <li>Display environment jump buttons and apply table styling within the app.</li>
+      <li>Restore user preferences on the extension options page.</li>
+    </ul>
+    <p>Data is never used for analytics, advertising, profiling, or any purpose unrelated to the extension's login-helper functionality.</p>
+
+    <h2>Data Export &amp; Import</h2>
+    <p>
+      Users may export their credentials and settings to a local <code>.gibl</code> file at any time.
+      Exported files are encrypted using AES-256-GCM before being written to disk.
+      The extension does not upload, transmit, or share these files.
+    </p>
+
+    <h2>Third-Party Sharing</h2>
+    <p>
+      We do not sell, transfer, or share any user data with third parties under any circumstances.
+      The extension makes no network requests of its own.
+    </p>
+
+    <h2>Data Retention &amp; Deletion</h2>
+    <p>
+      All data is stored locally within the user's Chrome profile. Users can delete individual credentials
+      from the extension's options page at any time, or remove all data by uninstalling the extension
+      and clearing Chrome Sync data for the extension from Chrome settings.
+    </p>
+
+    <h2>Remote Code</h2>
+    <p>
+      The extension does not fetch or execute any remotely hosted code. All scripts are bundled
+      statically within the extension package and reviewed at the time of publication.
+    </p>
+
+    <h2>Scope</h2>
+    <p>
+      This extension is intended exclusively for internal use by GIBL and Amnil Technologies staff.
+      It activates only on the following authorized domains:
+    </p>
+    <ul>
+      <li>account-opening.gibl.com.np</li>
+      <li>uat-account-opening.gibl.com.np</li>
+      <li>uatinstant-account-opening.gibl.com.np</li>
+      <li>globalro.gibl.com.np</li>
+      <li>giblbpm-designeradmin.gibl.com.np</li>
+      <li>giblbpm-sso.gibl.com.np</li>
+      <li>giblbpm-tms.gibl.com.np</li>
+      <li>localhost:3001 (local development only)</li>
+    </ul>
+
+    <h2>Changes to This Policy</h2>
+    <p>
+      If this policy is updated, the revised version will be published alongside the next extension update
+      on the Chrome Web Store. Continued use of the extension after an update constitutes acceptance
+      of the revised policy.
+    </p>
+
+    <h2>Contact</h2>
+    <div class="contact-box">
+      <p>For questions about this privacy policy or the extension, contact:</p>
+      <p style="margin-top:8px;">
+        <strong>Amnil Technologies Pvt. Ltd.</strong><br />
+        Kathmandu, Nepal<br />
+        <a href="mailto:info@amniltech.com">info@amniltech.com</a>
+      </p>
+    </div>
+
+    <footer>
+      &copy; 2025 Amnil Technologies Pvt. Ltd. &nbsp;·&nbsp; GIBL Acc Opening Helper
+    </footer>
+  </div>
+</body>
+</html>
